@@ -1,0 +1,779 @@
+<template>
+    <div class="page">
+        <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+        color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+            <div class="row"
+                style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+                <div class="col-33">
+                    <a href="#" class="link back button button-raised icon-only"
+                        style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                        <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                        <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+                    </a>
+                </div>
+                <div class="col-33">
+                    <p
+                        style="position: absolute;right: 33%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                        3rd Party Apps
+                    </p>
+                </div>
+                <div class="col-33">
+
+                </div>
+            </div>
+            <div class="item-media"><img src="img/homesileo.png"
+                    style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+            </div>
+        </div>
+        <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/Sources/Acutus/Acutus.jpg" style="border-radius: 50px;" width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Acutus</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="acutus" @click="${() => showDeterminate('acutus')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="acutus"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://senumy.com/apps.senumy.com/acutus/actus/acutus.fun/acutus.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-acutus"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/appbox.png" style="border-radius: 50px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Appbox</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="appbox" @click="${() => showDeterminate('appbox')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="appbox"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://download.pangu8.com/app/sparkle/source/appbox.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-appbox"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/trollhub.png" style="border-radius: 50px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Troll Hub</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="trollhub"
+                                        @click="${() => showDeterminate('trollhub')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="trollhub"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/configs/thirdpartyappstores/trollhub.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-trollhub"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/NoCodeHub.jpg" style="border-radius: 50px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">No Code Hub</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="nocodehub"
+                                        @click="${() => showDeterminate('nocodehub')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="nocodehub"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/configs/thirdpartyappstores/nocodehub.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-nocodehub"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/bunnyinject.png" style="border-radius: 50px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Bunny Inject</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="bunnyinject"
+                                        @click="${() => showDeterminate('bunnyinject')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="bunnyinject"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="http://semijbapps.com/thirdpartyapps/secure/bunnyInject.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-bunnyinject"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/cokernut_x.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">CokernutX</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cokernutx"
+                                        @click="${() => showDeterminate('cokernutx')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cokernutx"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="http://semijbapps.com/thirdpartyapps/secure/cokernutx.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-cokernutx"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/eonhub.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">EonHub App</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="eonhub" @click="${() => showDeterminate('eonhub')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="eonhub"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="http://semijbapps.com/thirdpartyapps/secure/eonhubapp.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-eonhub"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/free_box.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Free Box</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="freebox" @click="${() => showDeterminate('freebox')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="freebox"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/app_configs/presecure_apps/freebox.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-freebox"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/ios_gods.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">iOSGods</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="iosgods" @click="${() => showDeterminate('iosgods')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="iosgods"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/app_configs/presecure_apps/iosgods.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-iosgods"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/ipabox.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">iPA Box</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="ipabox" @click="${() => showDeterminate('ipabox')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="ipabox"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://ipabox.store/install/iPABoxAPP.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-ipabox"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/rockertstore.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Rocket Store</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="rocket_store"
+                                        @click="${() => showDeterminate('rocket_store')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="rocket_store"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/app_configs/presecure_apps/rocketstore.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-rocket_store"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/tweakhome.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Tweakhome</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="tweakhome"
+                                        @click="${() => showDeterminate('tweakhome')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="tweakhome"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://semijbapps.com/app_configs/presecure_apps/tweakhome.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-tweakhome"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/cyrushub.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Cyrushub</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cyrushub"
+                                        @click="${() => showDeterminate('cyrushub')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cyrushub"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="http://semijbapps.com/thirdpartyapps/secure/cyrushub.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-cyrushub"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/zeus.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">ZEUS</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="zeus" @click="${() => showDeterminate('zeus')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="zeus"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="http://install.zjailbreak.com/app/zjailbreak/z/secure/getzeus.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-zeus"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/Appvalley.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Appvalley</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="appvalley"
+                                        @click="${() => showDeterminate('appvalley')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="appvalley"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://cydia2.com/installprofile/third-party/appvalley.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-appvalley"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/FtOS.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">FtOS</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="ftos" @click="${() => showDeterminate('ftos')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="ftos"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://cydia2.com/installprofile/third-party/ftos12vn.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-ftos"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/Flekstore.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Flekstore</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="flekstore"
+                                        @click="${() => showDeterminate('flekstore')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="flekstore"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://flekstore.com/client/index/" class="link external"
+                                            style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-flekstore"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/TopStore.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">TopStore</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="topstore"
+                                        @click="${() => showDeterminate('topstore')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="topstore"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://cydia2.com/installprofile/third-party/TopStore-1.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-topstore"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/Pandahelper.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Panda Helper Lite</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="panda_helper_lite"
+                                        @click="${() => showDeterminate('panda_helper_lite')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="panda_helper_lite"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://cydia2.com/installprofile/third-party/panda-helperlite.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-panda_helper_lite"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/Emus4u.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Emus4u</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="emus4u" @click="${() => showDeterminate('emus4u')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="emus4u"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://download.emus4u.com/emus4u.mobileconfig" class="link external"
+                                            style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-emus4u"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/thirdparty/TweakDoor.png" style="border-radius: 15px;"
+                                    width="40" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">TweakDoor</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="tweakdoor"
+                                        @click="${() => showDeterminate('tweakdoor')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="tweakdoor"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="https://cydia2.com/installprofile/third-party/Tweakdoor.mobileconfig"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-tweakdoor"></p>
+                </ul>
+            </div>
+
+
+
+        </div>
+    </div>
+</template>
+
+<script>
+    export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+        let determinateLoading = false;
+
+        const showDeterminate = (id) => {
+            if (determinateLoading) return;
+            determinateLoading = true;
+
+            // Get the button and progress bar elements dynamically based on the ID
+            const getButton = document.querySelector(`button[data-id="${id}"]`);
+            const installButton = getButton.nextElementSibling;
+            const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+            // Change button text to "Queue"
+            getButton.textContent = "QUEUE";
+
+            var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+            var progress = 0;
+            function simulateLoading() {
+                setTimeout(function () {
+                    var progressBefore = progress;
+                    progress += Math.random() * 20;
+                    $f7.progressbar.set(progressBarEl, progress);
+
+                    if (progressBefore < 100) {
+                        simulateLoading(); // Continue "loading"
+                    } else {
+                        determinateLoading = false;
+                        $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                        // Show the popup and simulate lines loading one by one
+                        showPopupWithLines(id);
+
+                        // Toggle buttons
+                        getButton.style.display = "none";
+                        installButton.style.display = "block";
+                    }
+                }, Math.random() * 200 + 200);
+            }
+            simulateLoading();
+        };
+
+        const showPopupWithLines = (id) => {
+            const lines = [
+                "Expand your options with third-party apps – download today!",
+                "Discover new features with trusted third-party apps!",
+                "Unlock additional functionality on your device with third-party apps!",
+                "Download third-party apps for unique experiences beyond the default!",
+                "Explore a world of possibilities with third-party apps – get them now!",
+                "Done and click Install button to get the app."
+            ];
+
+
+            // Create a popup
+            const popup = $f7.popup.create({
+                content: `
+                 <div class="popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                     <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                         
+                         
+                         <!-- Container for the lines -->
+                         <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+ 
+                         <!-- Progress bar below the lines container -->
+                         <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                             <span class="progressbar-infinite color-blue"></span>
+                         </p>
+ 
+                         <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                     </div>
+                 </div>
+             `
+            });
+
+            popup.open();
+
+            let currentLine = 0;
+            const textContainer = document.getElementById("popup-text");
+            const doneButton = document.getElementById("done-btn");
+            const progressBarContainer = document.getElementById("progress-bar-container");
+
+            // Function to display each line with a delay and append them without removing previous lines
+            const displayNextLine = () => {
+                if (currentLine < lines.length) {
+                    const newLine = document.createElement('div');
+
+                    // Check if it's the last line
+                    if (currentLine === lines.length - 1) {
+                        // Add text before "Install"
+                        newLine.appendChild(document.createTextNode("Done and click "));
+
+                        // Create a span for the "Install" word with custom styling
+                        const installText = document.createElement('span');
+                        installText.style.color = "red";
+                        installText.style.fontWeight = "bold";
+                        installText.textContent = "Install";
+
+                        // Append the styled "Install" word
+                        newLine.appendChild(installText);
+
+                        // Add text after "Install"
+                        newLine.appendChild(document.createTextNode(" button to get the app."));
+                    } else {
+                        newLine.textContent = lines[currentLine]; // Use regular text for other lines
+                    }
+
+                    textContainer.appendChild(newLine); // Append the new line
+                    currentLine++;
+                    setTimeout(displayNextLine, 1000); // Display next line after 1 second
+                } else {
+                    // After all lines are loaded, hide the progress bar and enable the Done button
+                    progressBarContainer.style.display = "none"; // Hide the progress bar
+                    doneButton.disabled = false; // Enable the Done button
+                }
+            };
+            // Start displaying lines
+            displayNextLine();
+            // Function to close the popup when the Done button is clicked
+            doneButton.addEventListener("click", () => {
+                popup.close();
+            });
+
+            // Apply custom styling for the Done button to appear at the bottom
+            doneButton.style.position = "fixed";
+            doneButton.style.bottom = "100px";
+            doneButton.style.left = "33%"; // Centers the button horizontally
+            doneButton.style.width = "133px";
+            doneButton.style.height = "37px";
+            doneButton.style.backgroundColor = "#049b99";
+            doneButton.style.color = "white";
+            doneButton.style.borderRadius = "10px";
+
+            displayNextLine(); // Start displaying lines
+        };
+
+        return $render;
+    };
+
+
+</script>

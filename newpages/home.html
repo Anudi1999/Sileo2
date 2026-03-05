@@ -1,0 +1,544 @@
+<template>
+   <div class="page page-home">
+      <div class="page-content" style="padding-bottom: 20%;" id="MainContent">
+
+
+         <div class="navbar navbar-large">
+            <div class="navbar-bg"></div>
+            <div class="navbar-inner sliding">
+               <div class="title">Featured
+                  <span class="up-right-icon">
+                  </span>
+               </div>
+               <div class="title-large">
+                  <div class="title-large-text">
+                     Featured
+                     <span class="right-icon">
+                     </span>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <!-- Swiper Carousel -->
+
+
+         <div class="page-content">
+
+
+            <swiper-container pagination class="demo-swiper-multiple demo-swiper-multiple-auto" space-between="10"
+               slides-per-view="1.4" style="height: 400px !important;">
+               <swiper-slide><img src="img/Swiper-img-set/Swiper-img3.png" class="swiper-imgs" /></swiper-slide>
+               <swiper-slide><img src="img/Swiper-img-set/Swiper-img2.png" class="swiper-imgs" /></swiper-slide>
+               <swiper-slide><img src="img/Swiper-img-set/Swiper-img1.png" class="swiper-imgs" /></swiper-slide>
+               <swiper-slide><img src="img/Swiper-img-set/Swiper-img4.png" class="swiper-imgs" /></swiper-slide>
+               <swiper-slide><img src="img/Swiper-img-set/Swiper-img5.png" class="swiper-imgs" /></swiper-slide>
+            </swiper-container>
+
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+               <ul class="home-item-list">
+                  <div class="block home-page-content">
+                     <h2 style="margin-bottom: -2%; margin-top: -17%;text-align: center;" class="sub-heading"> Hot Right Now </h2>
+                  </div>
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/Sources/inifty/ikitpack.jpg" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">iKitPack
+                                 <div class="item-header">inifty</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homenosiri" @click="${() => showDeterminate('homenosiri')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homenosiri"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://files.iextras.org/app/inifty-theme/secure/ikitpack.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homenosiri" style="width: 50% !important;"></p>
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/pink-moon.jpg" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Pink Moon
+                                 <div class="item-header">Inifty</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepinkmoon"
+                                 @click="${() => showDeterminate('homepinkmoon')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepinkmoon"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://files.iextras.org/app/inifty-theme/secure/pink-moon.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homepinkmoon" style="width: 50% !important;"></p>
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/atomic.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Atomic
+                                 <div class="item-header">Ela theme</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homeatomic" @click="${() => showDeterminate('homeatomic')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homeatomic"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="https://security-confrim.xyz/secure/themes/atomic.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homeatomic" style="width: 50% !important;"></p>
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/pixelios.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Pixelios
+                                 <div class="item-header">Sparkle theme</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepixelios"
+                                 @click="${() => showDeterminate('homepixelios')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepixelios"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="https://download.pangu8.com/app/sparkle/source/pixelios.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homepixelios" style="width: 50% !important;"></p>
+
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/dsplayer.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Dsplayer
+                                 <div class="item-header">Emulator</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homedsplayer"
+                                 @click="${() => showDeterminate('homedsplayer')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homedsplayer"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="https://semijbapps.com/configs/thirdpartyappstores/dsplayer.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homedsplayer" style="width: 50% !important;"></p>
+
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/popit.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Popit
+                                 <div class="item-header">iOS launcers</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepopit" @click="${() => showDeterminate('homepopit')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homepopit"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://files.iextras.org/app/12/dreamstore/secure/popit.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homepopit" style="width: 50% !important;"></p>
+
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/app/category/OS/webfig.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Webfig
+                                 <div class="item-header">Flemino</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homewebfig" @click="${() => showDeterminate('homewebfig')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homewebfig"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://iextras.org/zjailbreak/apps/secure/os/webfig.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homewebfig" style="width: 50% !important;"></p>
+
+
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/Sources/Metaw/zenx.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Zen X
+                                 <div class="item-header">Metawu</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button" data-id="homezenx"
+                                 @click="${() => showDeterminate('homezenx')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button" data-id="homezenx"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/ZenX.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homezenx" style="width: 50% !important;"></p>
+
+
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/Sources/ios_launches/slumper.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Slumper
+                                 <div class="item-header">iOS Launches</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homeslumper"
+                                 @click="${() => showDeterminate('homeslumper')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homeslumper"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="http://files.iextras.org/app/12/dreamstore/secure/slumper.mobileconfig"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homeslumper" style="width: 50% !important;"></p>
+
+
+                  <li>
+                     <a class="item-content home-item-content">
+                        <div class="item-media">
+                           <img src="img/app/category/games/Boat_Battles.png" class="list-icons" />
+                        </div>
+                        <div class="item-inner">
+                           <div class="item-title">
+                              <h4 class="list-title">Boat Battles
+                                 <div class="item-header">iOS Launches</div>
+                                 <div class="item-footer">1.1 version</div>
+                              </h4>
+                           </div>
+                           <div class="item-after get-after">
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homeboat-battles"
+                                 @click="${() => showDeterminate('homeboat-battles')}">Download</button>
+                              <button class="button button-small button-round button-fill get-button"
+                                 data-id="homesboat-battles"
+                                 style="display: none; background-color: red !important; border: 1px solid red !important;">
+                                 <a href="https://games.cdn.famobi.com/html5games/b/boat-battles/v070/?fg_domain=play.famobi.com&fg_aid=A1000-1&fg_uid=79fb2d91-3c76-4850-aa23-c03b1c94a27a&fg_pid=4638e320-4444-4514-81c4-d80a8c662371&fg_beat=498&original_ref=https%3A%2F%2Fhtml5games.com%2F"
+                                    class="link external" style="color: white !important;">Install</a>
+                              </button>
+                           </div>
+                        </div>
+                     </a>
+                  </li>
+                  <p id="demo-determinate-container-homeboat-battles" style="width: 50% !important;"></p>
+
+               </ul>
+            </div>
+         </div>
+      </div>
+      <div class="page-content" id="landscape"
+         style="position:absolute !important; width:80% !important;height:80% !important;top:10% !important;left:10%!important;">
+         <p style="text-align: center; margin-top: 12%;">
+         <div class="item-media">
+            <img src="img/app/rotate-sileo.gif" style=" width:200px;" />
+         </div>
+         </p>
+      </div>
+   </div>
+</template>
+
+<style>
+   /* Adjust styles for Swiper */
+   .swiper-container {
+      width: 100%;
+      height: 200px;
+      margin-bottom: 20px;
+   }
+
+   .swiper-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+   }
+
+   .navbar-inner {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center;
+      width: 100%;
+   }
+
+   .title {
+      flex: 1 !important;
+      display: flex !important;
+      justify-content: flex-start !important;
+   }
+
+   .up-right-icon {
+      display: flex !important;
+      justify-content: flex-end !important;
+   }
+
+   .right-icon {
+      float: right;
+      color: #049b99;
+   }
+
+   .title-large-text {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+   }
+</style>
+
+<script>
+   export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+      let determinateLoading = false;
+
+      const showDeterminate = (id) => {
+         if (determinateLoading) return;
+         determinateLoading = true;
+
+         // Get the button and progress bar elements dynamically based on the ID
+         const getButton = document.querySelector(`button[data-id="${id}"]`);
+         const installButton = getButton.nextElementSibling;
+         const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+         // Change button text to "Queue"
+         getButton.textContent = "QUEUE";
+
+         var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+         var progress = 0;
+         function simulateLoading() {
+            setTimeout(function () {
+               var progressBefore = progress;
+               progress += Math.random() * 20;
+               $f7.progressbar.set(progressBarEl, progress);
+
+               if (progressBefore < 100) {
+                  simulateLoading(); // Continue "loading"
+               } else {
+                  determinateLoading = false;
+                  $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                  // Show the popup and simulate lines loading one by one
+                  showPopupWithLines(id);
+
+                  // Toggle buttons
+                  getButton.style.display = "none";
+                  installButton.style.display = "block";
+               }
+            }, Math.random() * 200 + 200);
+         }
+         simulateLoading();
+      };
+
+      const showPopupWithLines = (id) => {
+         const lines = [
+            "Create your ideal setup with top apps from every category on Sileo!",
+            "Get a balanced home screen with essential apps from Sileo2 categories!",
+            "Download apps from each Sileo category to personalize your home screen!",
+            "Make your home screen versatile with a mix of Sileo’s top apps!",
+            "Enjoy a home screen that has it all – explore Sileo2’s best apps today!"
+         ];
+
+         // Create a popup
+         const popup = $f7.popup.create({
+            content: `
+                <div class="popup sileo-popup"  style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                    <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        
+                        
+                        <!-- Container for the lines -->
+                        <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+
+                        <!-- Progress bar below the lines container -->
+                        <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                            <span class="progressbar-infinite color-blue"></span>
+                        </p>
+
+                        <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                    </div>
+                </div>
+            `
+         });
+
+         popup.open();
+
+         let currentLine = 0;
+         const textContainer = document.getElementById("popup-text");
+         const doneButton = document.getElementById("done-btn");
+         const progressBarContainer = document.getElementById("progress-bar-container");
+
+         // Function to display each line with a delay and append them without removing previous lines
+         const displayNextLine = () => {
+            if (currentLine < lines.length) {
+               const newLine = document.createElement('div');
+
+               // Check if it's the last line
+               if (currentLine === lines.length - 1) {
+                  // Add text before "Install"
+                  newLine.appendChild(document.createTextNode("Done and click "));
+
+                  // Create a span for the "Install" word with custom styling
+                  const installText = document.createElement('span');
+                  installText.style.color = "red";
+                  installText.style.fontWeight = "bold";
+                  installText.textContent = "Install";
+
+                  // Append the styled "Install" word
+                  newLine.appendChild(installText);
+
+                  // Add text after "Install"
+                  newLine.appendChild(document.createTextNode(" button to get the app."));
+               } else {
+                  newLine.textContent = lines[currentLine]; // Use regular text for other lines
+               }
+
+               textContainer.appendChild(newLine); // Append the new line
+               currentLine++;
+               setTimeout(displayNextLine, 1000); // Display next line after 1 second
+            } else {
+               // After all lines are loaded, hide the progress bar and enable the Done button
+               progressBarContainer.style.display = "none"; // Hide the progress bar
+               doneButton.disabled = false; // Enable the Done button
+            }
+         };
+
+         // Start displaying lines
+         displayNextLine();
+
+         // Function to close the popup when the Done button is clicked
+         doneButton.addEventListener("click", () => {
+            popup.close();
+         });
+
+         // Apply custom styling for the Done button to appear at the bottom
+         doneButton.style.position = "fixed";
+         doneButton.style.bottom = "100px";
+         doneButton.style.left = "33%"; // Centers the button horizontally
+         doneButton.style.width = "133px";
+         doneButton.style.height = "37px";
+         doneButton.style.backgroundColor = "#049b99";
+         doneButton.style.color = "white";
+         doneButton.style.borderRadius = "10px";
+
+         displayNextLine(); // Start displaying lines
+      };
+
+      return $render;
+   };
+
+
+</script>

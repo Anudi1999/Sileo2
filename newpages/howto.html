@@ -1,0 +1,229 @@
+<template>
+    <div class="page page-home">
+        <div class="page-content" style="padding-bottom: 20%;" id="MainContent">
+            <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+      color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+
+                <div class="row"
+                    style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+
+                    <div class="col-33">
+                        <p
+                            style="position: absolute;right: 28%;top:2%;margin-bottom: 8%; color:white;font-size:18px;font-weight: bold;margin-right: -15px;">
+                            How to Add Repos?</p>
+                    </div>
+
+
+                </div>
+
+                <div class="item-media"><img src="img/homesileo.png"
+                    style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+              </div>
+
+
+            </div>
+
+            <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+
+
+
+
+
+
+                <div class="block">
+                    <ol style="font-size: 15px; line-height: inherit;">
+                        <li style="margin-top: 10px;"><a href="/repos/"
+                                style="color: #007aff !important; text-decoration: underline;">Visit the Repos page</a> &
+                            Copy the source URL to add it.</li>
+                        <p style="text-align:center"><img src="img/HowTo/repoSS.png"
+                                style="width: 50% ;margin-top: 3%;margin-right: 20px;" /></p>
+                        <!-- <li style="margin-top: 10px;">Install jailbreak and 3rd-party apps, tweaks, and themes after adding sources.</li> -->
+                        <li style="margin-top: 10px;">Tap the '+' icon on Sources tab to add the source.</li>
+                        <p style="text-align:center"><img src="img/HowTo/home.png"
+                                style="width: 50%;margin-top: 3%;margin-right: 20px;" /></p>
+                        <li style="margin-top: 10px;">Paste the URL and Click on "Add Source"</li>
+                        <p style="text-align:center"><img src="img/HowTo/AddSource.png"
+                                style="width: 50%;margin-top: 3%;margin-right: 20px;" /></p>
+                        <p style="text-align:center"><img src="img/HowTo/AfterAdd.png"
+                                style="width: 50%; margin-top: 3%;margin-right: 20px;" /></p>
+                    </ol>
+                </div>
+
+            </div>
+
+
+        </div>
+        <div class="page-content rotate-sileo" id="landscape"
+            style="position:absolute !important; width:80% !important;height:80% !important;top:10% !important;left:10%!important;">
+            <p style="text-align: center; margin-top: 12%;">
+            <div class="item-media">
+                <img src="img/app/rotate-sileo.gif" style=" width:200px;" />
+            </div>
+            </p>
+        </div>
+        <div class="page-content" id="landscape"
+         style="position:absolute !important; width:80% !important;height:80% !important;top:10% !important;left:10%!important;">
+         <p style="text-align: center; margin-top: 12%;">
+         <div class="item-media">
+            <img src="img/app/rotate-sileo.gif" style=" width:200px;" />
+         </div>
+         </p>
+      </div>
+    </div>
+</template>
+
+<style>
+    .list ul:before,
+    .list ul:after {
+        background-color: white !important;
+    }
+
+    .list .item-content {
+        margin-top: -2% !important;
+    }
+
+    .demo-swiper .swiper-slide {
+        font-size: 25px;
+        font-weight: 300;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        color: #000;
+    }
+
+    .demo-swiper .swiper-slide {
+        box-sizing: border-box;
+        border: 1px solid #ddd;
+        background: #fff;
+    }
+
+    .demo-swiper {
+        margin: 0px 0 35px;
+        font-size: 18px;
+        height: 120px;
+    }
+
+    .demo-swiper.demo-swiper-auto .swiper-slide {
+        width: 100%;
+    }
+
+    .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(2n) {
+        width: 100%;
+    }
+
+    .demo-swiper.demo-swiper-auto .swiper-slide:nth-child(3n) {
+        width: 100%;
+    }
+</style>
+
+<script>
+    export default function (props, ctx) {
+        var $f7router = ctx.$f7router;
+        var $el = ctx.$el;
+        var $f7 = ctx.$f7;
+        var $onMounted = ctx.$onMounted;
+        var $on = ctx.$on;
+
+        function onResize() {
+            if ($f7.width >= 768) {
+                $el.value.find('.list:not(.searchbar-not-found)').addClass('menu-list');
+            } else {
+                $el.value.find('.list:not(.searchbar-not-found)').removeClass('menu-list');
+            }
+        }
+
+        if ($f7.theme === 'aurora') {
+            $onMounted(function () {
+                $el.value.find('.list a[href]:not(.external)').attr('data-reload-detail', 'true');
+                onResize();
+            });
+
+            $on('pageAfterIn', function () {
+                if ($f7.width >= 768) {
+                    $f7router.navigate('/about/', { reloadDetail: true });
+                }
+            })
+
+            $f7.on('resize', onResize);
+
+            $f7router.on('routeChange', function (route) {
+                var url = route.url;
+                if (!$el.value) return;
+                var $linkEl = $el.value.find('a[href="' + url + '"]');
+                if (!$linkEl.length) return;
+                $el.value.find('.item-selected').removeClass('item-selected');
+                $linkEl.addClass('item-selected');
+            });
+        }
+
+
+
+        const Reloadme = () => {
+            console.log("Click on Reload Btn to Reload");
+            location.reload();
+
+
+        }
+
+
+        const ForYou = () => {
+
+            var element = document.getElementById("ForYou");
+            element.classList.add("button-active");
+
+
+            var element1 = document.getElementById("Theme");
+            element1.classList.remove("button-active");
+
+            var element1 = document.getElementById("Popular");
+            element1.classList.remove("button-active");
+
+            document.getElementById("ForYouApp").style.display = "block";
+            document.getElementById("PopularApp").style.display = "none";
+            document.getElementById("ThemeApp").style.display = "none";
+
+        }
+
+
+        const Theme = () => {
+
+            var element = document.getElementById("Theme");
+            element.classList.add("button-active");
+
+            var element1 = document.getElementById("ForYou");
+            element1.classList.remove("button-active");
+
+            var element1 = document.getElementById("Popular");
+            element1.classList.remove("button-active");
+
+            document.getElementById("ThemeApp").style.display = "block";
+            document.getElementById("ForYouApp").style.display = "none";
+            document.getElementById("PopularApp").style.display = "none";
+
+        }
+
+        const Popular = () => {
+
+            var element = document.getElementById("Popular");
+            element.classList.add("button-active");
+
+            var element1 = document.getElementById("ForYou");
+            element1.classList.remove("button-active");
+
+            var element1 = document.getElementById("Theme");
+            element1.classList.remove("button-active");
+
+
+            document.getElementById("PopularApp").style.display = "block";
+            document.getElementById("ForYouApp").style.display = "none";
+            document.getElementById("ThemeApp").style.display = "none";
+
+
+
+        }
+
+
+        return $render;
+    };
+</script>

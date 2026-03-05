@@ -1,0 +1,163 @@
+.home-page {
+    background-color: white !important;
+}
+
+.title-large-text {
+    font-weight: bold !important;
+}
+
+.list-icons {
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 15px !important;
+}
+
+.navbar-inner {
+    display: flex !important;
+    justify-content: space-between !important;
+    /* Spread items */
+    align-items: center;
+    /* Align vertically */
+    width: 100%;
+}
+
+.title {
+    flex: 1 !important;
+    /* Take up remaining space */
+    display: flex !important;
+    justify-content: flex-start !important;
+    /* Align the title to the left */
+}
+
+.up-right-icon {
+    display: flex !important;
+    justify-content: flex-end !important;
+    /* Align icon to the right */
+}
+
+.right-icon {
+    float: right;
+    /* Align the icon to the right */
+    color: #049b99;
+}
+
+/* Optionally, add spacing between the text and the icon */
+.title-large-text {
+    display: flex;
+    justify-content: space-between;
+    /* Ensure space between text and icon */
+    align-items: center;
+}
+
+.icon-large {
+    font-size: 40px !important;
+}
+
+
+.get-button {
+    background-color: #25bdc8;
+    border: 1px solid #25bdc8;
+    color: white !important;
+    width: 90px !important;
+}
+
+.tab-link-active {
+    color: #049b99 !important;
+}
+
+
+.list-title {
+    color: black !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+}
+
+.swiper-imgs {
+    width: 100% !important;
+    border-radius: 20px !important;
+    height: auto !important;
+
+}
+
+.demo-swiper-multiple {
+    height: 200px !important;
+    border: 1px solid white !important;
+    margin-top: 5%;
+    margin-left: 4%;
+}
+
+
+.News-tab-title {
+    color: black;
+    font-weight: bold !important;
+    font-size: 30px !important;
+}
+
+.title-of-news {
+    color: #049b99 !important;
+    font-size: 22px !important;
+    font-weight: bold !important;
+}
+
+.sources-imgs {
+    width: 40px !important;
+    border-radius: 12px !important;
+}
+
+.repo-title {
+    color: black !important;
+    font-size: 23px !important;
+    margin-left: 4% !important;
+    font-weight: bold !important;
+}
+
+.home-item-content {
+    height: 85px !important;
+}
+
+.tab-label {
+    font-size: 20px !important;
+}
+
+.toolbar-bottom {
+    height: 12% !important;
+}
+
+.toolbar-inner {
+    padding-bottom: 7% !important;
+}
+
+.get-after {
+    margin-right: 5% !important;
+}
+
+.swiper-wrapper {
+    width: 35% !important;
+}
+
+.item-title {
+    color: black !important;
+}
+
+
+.sticky-heading {
+    position: sticky;
+    top: 0;
+    /* Adjust this value if you want some offset from the top */
+    background-color: white;
+    /* Optional: Set a background to avoid content showing through */
+    z-index: 1000;
+    /* Optional: Ensures the heading stays above other elements */
+    padding: 10px 0;
+    /* Optional: Add some padding if desired */
+    margin-left: 5%;
+    font-size: 20px;
+}
+
+.icon-after{
+    font-size: 18px !important;
+}
+
+.swipeout{
+    margin-right:4%;
+}

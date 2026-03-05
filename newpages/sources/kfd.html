@@ -1,0 +1,610 @@
+<template>
+    <div class="page">
+        <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+       color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+            <div class="row"
+                style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+                <div class="col-33">
+                    <a href="#" class="link back button button-raised icon-only"
+                        style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                        <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                        <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+                    </a>
+                </div>
+                <div class="col-33">
+                    <p
+                        style="position: absolute;right: 43%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                        KFD
+                    </p>
+                </div>
+                <div class="col-33">
+
+                </div>
+            </div>
+            <div class="item-media"><img src="img/homesileo.png"
+                    style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+            </div>
+        </div>
+        <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/Cluckabunga.jpg" style="border-radius: 15px;"
+                                    width="50" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Cluckabunga</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cluckabunga"
+                                        @click="${() => showDeterminate('cluckabunga')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="cluckabunga"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/Cluckbunga.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-cluckabunga"></p>
+                </ul>
+            </div>
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/Posi0nKFD.png" style="border-radius: 15px;" width="50" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Posi0n KFD A16</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="posi0nkfdA16"
+                                        @click="${() => showDeterminate('posi0nkfdA16')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="posi0nkfdA16"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/posi0nKFD_A16.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-posi0nkfdA16"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/Posi0nKFD.png" style="border-radius: 50px;" width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Posi0n KFD</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="posi0nkfd"
+                                        @click="${() => showDeterminate('posi0nkfd')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="posi0nkfd"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/posi0nKFD.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-posi0nkfd"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/PureKFD.png" style="border-radius: 50px;" width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">PureKFD</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="purekfd" @click="${() => showDeterminate('purekfd')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="purekfd"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/PureKFD.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-purekfd"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/SimpleKFD.png" style="border-radius: 50px;" width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Simple KFD</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="simplekfd"
+                                        @click="${() => showDeterminate('simplekfd')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="simplekfd"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/SimpleKFD15.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-simplekfd"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/SimpleKFD.png" style="border-radius: 50px;" width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Simple KFD 15</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="simplekfd15"
+                                        @click="${() => showDeterminate('simplekfd15')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="simplekfd15"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/SimpleKFD15.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-simplekfd15"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/kfd-exploit.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD 12 mini</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfd12mini"
+                                        @click="${() => showDeterminate('kfd12mini')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfd12mini"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_12mini_16.6b1.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfd12mini"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/KFDFontOverwrite.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD Font Overwrite</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdFontOverwrite"
+                                        @click="${() => showDeterminate('kfdFontOverwrite')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdFontOverwrite"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/KFDFontOverwrite14pro.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdFontOverwrite"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/KFDFontOverwrite.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFDFontOverwrite non 14 Pro</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdfontoverwritenon14pro"
+                                        @click="${() => showDeterminate('kfdfontoverwritenon14pro')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdfontoverwritenon14pro"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/KFDFontOverwritenon14pro.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdfontoverwritenon14pro"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/kfd-exploit.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD iPhone 13</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiphone13"
+                                        @click="${() => showDeterminate('kfdiphone13')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiphone13"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_iPhone_13_iOS16.6b1.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdiphone13"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/kfd-exploit.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD iPhone 13 Pro</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiPhone13Pro"
+                                        @click="${() => showDeterminate('kfdiPhone13Pro')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiPhone13Pro"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_iPhone_13_Pro_iOS16.6b1.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdiPhone13Pro"></p>
+                </ul>
+            </div>
+
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/kfd-exploit.png" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD iPhone 14 Pro</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiPhone14Pro"
+                                        @click="${() => showDeterminate('kfdiPhone14Pro')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdiPhone14Pro"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_iPhone_14_Pro_iOS16.6b1.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdiPhone14Pro"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/KFDKanna14ProMax.jpeg" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD Kanna Font iPhone 14 Pro/Max</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdKanna14ProMax"
+                                        @click="${() => showDeterminate('kfdKanna14ProMax')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdKanna14ProMax"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_Kanna_font_14Pro_14ProMax_only.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdKanna14ProMax"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/KFDKanna14ProMax.jpeg" style="border-radius: 50px;"
+                                    width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">KFD Kanna Font Destro</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdKannaFontDestro"
+                                        @click="${() => showDeterminate('kfdKannaFontDestro')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="kfdKannaFontDestro"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/kfd_Kanna_font_destroy.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-kfdKannaFontDestro"></p>
+                </ul>
+            </div>
+
+
+            <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+                <ul>
+                    <li>
+                        <a class="item-content">
+                            <div class="item-media">
+                                <img src="img/app/category/kfd/Misaka.jpg" style="border-radius: 50px;" width="44" />
+                            </div>
+                            <div class="item-inner">
+                                <div class="item-title">Misaka</div>
+                                <div class="item-after get-after">
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="misaka" @click="${() => showDeterminate('misaka')}">Download</button>
+                                    <button class="button button-small button-round button-fill get-button"
+                                        data-id="misaka"
+                                        style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                                        <a href="itms-services:///?action=download-manifest&url=https://zeus.me/dl/plist/misaka.plist"
+                                            class="link external" style="color: white !important;">Install</a>
+                                    </button>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <p id="demo-determinate-container-misaka"></p>
+                </ul>
+            </div>
+
+
+        </div>
+    </div>
+</template>
+
+<script>
+    export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+        let determinateLoading = false;
+
+        const showDeterminate = (id) => {
+            if (determinateLoading) return;
+            determinateLoading = true;
+
+            // Get the button and progress bar elements dynamically based on the ID
+            const getButton = document.querySelector(`button[data-id="${id}"]`);
+            const installButton = getButton.nextElementSibling;
+            const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+            // Change button text to "Queue"
+            getButton.textContent = "QUEUE";
+
+            var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+            var progress = 0;
+            function simulateLoading() {
+                setTimeout(function () {
+                    var progressBefore = progress;
+                    progress += Math.random() * 20;
+                    $f7.progressbar.set(progressBarEl, progress);
+
+                    if (progressBefore < 100) {
+                        simulateLoading(); // Continue "loading"
+                    } else {
+                        determinateLoading = false;
+                        $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                        // Show the popup and simulate lines loading one by one
+                        showPopupWithLines(id);
+
+                        // Toggle buttons
+                        getButton.style.display = "none";
+                        installButton.style.display = "block";
+                    }
+                }, Math.random() * 200 + 200);
+            }
+            simulateLoading();
+        };
+
+        const showPopupWithLines = (id) => {
+            const lines = [
+                "Discover the power of KFD apps – download and enhance your experience!",
+                "Unlock amazing features with KFD apps – download now!",
+                "Experience the best of KFD apps on your device today!",
+                "Elevate your app collection with KFD – download and explore!",
+                "Stay ahead with KFD apps – quick download, endless possibilities!",
+                "Done and click Install button to get the app."
+            ];
+
+            // Create a popup
+            const popup = $f7.popup.create({
+                content: `
+                 <div class="popup sileo-popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                     <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                         
+                         
+                         <!-- Container for the lines -->
+                         <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+ 
+                         <!-- Progress bar below the lines container -->
+                         <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                             <span class="progressbar-infinite color-blue"></span>
+                         </p>
+ 
+                         <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                     </div>
+                 </div>
+             `
+            });
+
+            popup.open();
+
+            let currentLine = 0;
+            const textContainer = document.getElementById("popup-text");
+            const doneButton = document.getElementById("done-btn");
+            const progressBarContainer = document.getElementById("progress-bar-container");
+
+            // Function to display each line with a delay and append them without removing previous lines
+            const displayNextLine = () => {
+                if (currentLine < lines.length) {
+                    const newLine = document.createElement('div');
+
+                    // Check if it's the last line
+                    if (currentLine === lines.length - 1) {
+                        // Add text before "Install"
+                        newLine.appendChild(document.createTextNode("Done and click "));
+
+                        // Create a span for the "Install" word with custom styling
+                        const installText = document.createElement('span');
+                        installText.style.color = "red";
+                        installText.style.fontWeight = "bold";
+                        installText.textContent = "Install";
+
+                        // Append the styled "Install" word
+                        newLine.appendChild(installText);
+
+                        // Add text after "Install"
+                        newLine.appendChild(document.createTextNode(" button to get the app."));
+                    } else {
+                        newLine.textContent = lines[currentLine]; // Use regular text for other lines
+                    }
+
+                    textContainer.appendChild(newLine); // Append the new line
+                    currentLine++;
+                    setTimeout(displayNextLine, 1000); // Display next line after 1 second
+                } else {
+                    // After all lines are loaded, hide the progress bar and enable the Done button
+                    progressBarContainer.style.display = "none"; // Hide the progress bar
+                    doneButton.disabled = false; // Enable the Done button
+                }
+            };
+
+            // Start displaying lines
+            displayNextLine();
+
+            // Function to close the popup when the Done button is clicked
+            doneButton.addEventListener("click", () => {
+                popup.close();
+            });
+
+            // Apply custom styling for the Done button to appear at the bottom
+            doneButton.style.position = "fixed";
+            doneButton.style.bottom = "100px";
+            doneButton.style.left = "33%"; // Centers the button horizontally
+            doneButton.style.width = "133px";
+            doneButton.style.height = "37px";
+            doneButton.style.backgroundColor = "#049b99";
+            doneButton.style.color = "white";
+            doneButton.style.borderRadius = "10px";
+
+            displayNextLine(); // Start displaying lines
+        };
+
+
+        return $render;
+    };
+
+
+</script>

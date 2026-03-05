@@ -1,0 +1,1218 @@
+<template>
+   <div class="page">
+      <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+       color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+         <div class="row"
+            style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+            <div class="col-33">
+               <a href="#" class="link back button button-raised icon-only"
+                  style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                  <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                  <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+               </a>
+            </div>
+            <div class="col-33">
+               <p
+                  style="position: absolute;right: 41%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                  Inifty
+               </p>
+            </div>
+            <div class="col-33">
+
+            </div>
+         </div>
+         <div class="item-media"><img src="img/homesileo.png"
+               style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+         </div>
+      </div>
+      <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <!-- Side Box 3D -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/sidebox-3d.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Side Box 3D</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="sideBox3D"
+                              @click="${() => showDeterminate('sideBox3D')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="sideBox3D"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/sidebox.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-sideBox3D"></p>
+
+               <!-- Craven -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/craven.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Craven</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="Craven"
+                              @click="${() => showDeterminate('Craven')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="Craven"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/craven.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-Craven"></p>
+
+               <!-- Ando iOS -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/ando-ios.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Ando iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="andoiOS"
+                              @click="${() => showDeterminate('andoiOS')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="andoiOS"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/ando-ios.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-andoiOS"></p>
+
+               <!-- Ace N iOS -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/ace-theme.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Ace N iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="aceNiOS"
+                              @click="${() => showDeterminate('aceNiOS')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="aceNiOS"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/ace-n-theme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-aceNiOS"></p>
+
+               <!-- Cirtangle Shadow -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/cirtangle-shadow.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Cirtangle Shadow</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="cirtangleShadow"
+                              @click="${() => showDeterminate('cirtangleShadow')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="cirtangleShadow"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/cirtangle-shadow.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-cirtangleShadow"></p>
+
+
+               <!-- UnPivot for iOS -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/unpivot-for-ios.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">UnPivot for iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="unPivot"
+                              @click="${() => showDeterminate('unPivot')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="unPivot"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/unpivot-ios.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-unPivot"></p>
+
+               <!-- Circle Bee -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/circle-bee.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Circle Bee</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="circleBee"
+                              @click="${() => showDeterminate('circleBee')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="circleBee"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/circle-bee.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-circleBee"></p>
+
+               <!-- Pink Moon -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/pink-moon.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Pink Moon</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="pinkMoon"
+                              @click="${() => showDeterminate('pinkMoon')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="pinkMoon"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/pink-moon.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-pinkMoon"></p>
+
+               <!-- Muze 3 -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/muze-3.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Muze 3</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="muze3"
+                              @click="${() => showDeterminate('muze3')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="muze3"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/muze.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-muze3"></p>
+
+               <!-- LonSh.theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/lonsh.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">LonSh.theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="lonSh"
+                              @click="${() => showDeterminate('lonSh')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="lonSh"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/lonsh.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-lonSh"></p>
+
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/circle-extreme.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Circle Icons Extreme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="circleIconsExtreme"
+                              @click="${() => showDeterminate('circleIconsExtreme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="circleIconsExtreme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/circle-iextreme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-circleIconsExtreme"></p>
+
+               <!-- Zuko -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/zuko.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Zuko</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="zuko"
+                              @click="${() => showDeterminate('zuko')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="zuko"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/zuko.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-zuko"></p>
+
+               <!-- Box Green -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/box-green.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Box Green</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="boxGreen"
+                              @click="${() => showDeterminate('boxGreen')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="boxGreen"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/boxgreen.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-boxGreen"></p>
+
+               <!-- iKitPack -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/ikitpack.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">iKitPack</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="iKitPack"
+                              @click="${() => showDeterminate('iKitPack')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="iKitPack"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/ikitpack.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-iKitPack"></p>
+
+               <!-- Shiny Purple -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/shiny-purple.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Shiny Purple</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="shinyPurple"
+                              @click="${() => showDeterminate('shinyPurple')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="shinyPurple"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/shiny-purple.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-shinyPurple"></p>
+
+               <!-- Simply & Cute -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/simply-cute.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Simply & Cute</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="simplyCute"
+                              @click="${() => showDeterminate('simplyCute')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="simplyCute"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/simplycute.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-simplyCute"></p>
+
+               <!-- POP Blue HD -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/pop-blue-hd.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">POP Blue HD</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="popBlueHD"
+                              @click="${() => showDeterminate('popBlueHD')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="popBlueHD"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/pop-blue-hd.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-popBlueHD"></p>
+
+
+               <!-- Penguin World -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/penguin-world.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Penguin World</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="penguinWorld" @click="${() => showDeterminate('penguinWorld')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="penguinWorld"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/penguin-world.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-penguinWorld"></p>
+
+               <!-- Dark Moon -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/dark-moon.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Dark Moon</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="darkMoon"
+                              @click="${() => showDeterminate('darkMoon')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="darkMoon"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/black-moon.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-darkMoon"></p>
+
+               <!-- Orange Light -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/orange-light.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Orange Light</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="orangeLight"
+                              @click="${() => showDeterminate('orangeLight')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="orangeLight"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/orange-light.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-orangeLight"></p>
+
+               <!-- Desa 1 -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/desa-1.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Desa 1</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="desa1"
+                              @click="${() => showDeterminate('desa1')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="desa1"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/desa.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-desa1"></p>
+
+               <!-- lanting -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/lanting.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">lanting</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="lanting"
+                              @click="${() => showDeterminate('lanting')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="lanting"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/lanting.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-lanting"></p>
+
+               <!-- Dark Glow 3D -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/dark-glow.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Dark Glow 3D</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="darkGlow3D"
+                              @click="${() => showDeterminate('darkGlow3D')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="darkGlow3D"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/dark-glow.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-darkGlow3D"></p>
+
+               <!-- Project Zero -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/projectzero.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Project Zero</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="projectZero"
+                              @click="${() => showDeterminate('projectZero')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="projectZero"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/project-zero.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-projectZero"></p>
+
+
+               <!-- Red iShadow -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/red-ishadow.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Red iShadow</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="rediShadow"
+                              @click="${() => showDeterminate('rediShadow')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="rediShadow"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/red-ishadow.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-rediShadow"></p>
+
+
+               <!-- RedAttract 3D -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/redattract-3d.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">RedAttract 3D</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="redAttract3D" @click="${() => showDeterminate('redAttract3D')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="redAttract3D"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/red-attract.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-redAttract3D"></p>
+
+               <!-- Black Boom -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/black-boom.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Boom</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackBoom"
+                              @click="${() => showDeterminate('blackBoom')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackBoom"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/black-boom.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackBoom"></p>
+
+               <!-- B7acknGr4y -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/b7acknGr4y.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">B7acknGr4y</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="b7acknGr4y"
+                              @click="${() => showDeterminate('b7acknGr4y')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="b7acknGr4y"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/b7ackngr4y.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-b7acknGr4y"></p>
+
+               <!-- Green iOS -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/green-ios.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Green iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="greeniOS"
+                              @click="${() => showDeterminate('greeniOS')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="greeniOS"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/green-ios.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-greeniOS"></p>
+
+               <!-- Coedo -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/coedo.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Coedo</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="coedo"
+                              @click="${() => showDeterminate('coedo')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="coedo"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/coedo.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-coedo"></p>
+
+
+               <!-- iAtomic -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/iatomic.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">iAtomic</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="iAtomic"
+                              @click="${() => showDeterminate('iAtomic')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="iAtomic"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/iatomic.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-iAtomic"></p>
+
+               <!-- Light Metallic-iOS -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/light-metallic.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Light Metallic-iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="lightMetallic"
+                              @click="${() => showDeterminate('lightMetallic')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="lightMetallic"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/light-metallic.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-lightMetallic"></p>
+
+               <!-- Oyster -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/oyster.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Oyster</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="oyster"
+                              @click="${() => showDeterminate('oyster')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="oyster"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/oyster.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-oyster"></p>
+
+               <!-- Smooth Purple -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/smooth-purple.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Smooth Purple</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="smoothPurple" @click="${() => showDeterminate('smoothPurple')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="smoothPurple"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/smooth-purple.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-smoothPurple"></p>
+
+               <!-- Neon -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/neon.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Neon</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="neon"
+                              @click="${() => showDeterminate('neon')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="neon"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/neon.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-neon"></p>
+
+               <!-- WhiteDrawn -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/whitedrawn.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">WhiteDrawn</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="whiteDrawn"
+                              @click="${() => showDeterminate('whiteDrawn')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="whiteDrawn"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/whitedrawn.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-whiteDrawn"></p>
+
+               <!-- Emojis -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/emojis.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Emojis</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="emojis"
+                              @click="${() => showDeterminate('emojis')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="emojis"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/emojis.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-emojis"></p>
+
+
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/retrofit-ios.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Retrofit iOS</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="retrofitIOS"
+                              @click="${() => showDeterminate('retrofitIOS')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="retrofitIOS"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/retrofit-ios.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-retrofitIOS"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= SHINY PINK ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/shiny-pink.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Shiny Pink</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="shinyPink"
+                              @click="${() => showDeterminate('shinyPink')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="shinyPink"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/shiny-pink.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-shinyPink"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= ICLASSIC POWER ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/iclassic-power.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">iClassic Power</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="iclassicPower"
+                              @click="${() => showDeterminate('iclassicPower')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="iclassicPower"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/iclassic-power.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-iclassicPower"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= BLUE WORLD ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/blue-world.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Blue World</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blueWorld"
+                              @click="${() => showDeterminate('blueWorld')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blueWorld"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/blue-world.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blueWorld"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= CANDY ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/candy.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Candy</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="candy"
+                              @click="${() => showDeterminate('candy')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="candy"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/candy.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-candy"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= WORDING ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/wording.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Wording</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="wording"
+                              @click="${() => showDeterminate('wording')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="wording"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/wording.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-wording"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= GREEN ON PINK ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/green-on-pink.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Green on Pink</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="greenOnPink"
+                              @click="${() => showDeterminate('greenOnPink')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="greenOnPink"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/green-on-pink.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-greenOnPink"></p>
+            </ul>
+         </div>
+
+         <!-- ======================================= DENT ====================================================== -->
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/inifty/dent.jpg" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Dent</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="dent"
+                              @click="${() => showDeterminate('dent')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="dent"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="http://files.iextras.org/app/inifty-theme/secure/dent.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-dent"></p>
+
+
+            </ul>
+         </div>
+
+
+      </div>
+   </div>
+</template>
+
+
+<script>
+   export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+      let determinateLoading = false;
+
+      const showDeterminate = (id) => {
+         if (determinateLoading) return;
+         determinateLoading = true;
+
+         // Get the button and progress bar elements dynamically based on the ID
+         const getButton = document.querySelector(`button[data-id="${id}"]`);
+         const installButton = getButton.nextElementSibling;
+         const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+         // Change button text to "Queue"
+         getButton.textContent = "QUEUE";
+
+         var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+         var progress = 0;
+         function simulateLoading() {
+            setTimeout(function () {
+               var progressBefore = progress;
+               progress += Math.random() * 20;
+               $f7.progressbar.set(progressBarEl, progress);
+
+               if (progressBefore < 100) {
+                  simulateLoading(); // Continue "loading"
+               } else {
+                  determinateLoading = false;
+                  $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                  // Show the popup and simulate lines loading one by one
+                  showPopupWithLines(id);
+
+                  // Toggle buttons
+                  getButton.style.display = "none";
+                  installButton.style.display = "block";
+               }
+            }, Math.random() * 200 + 200);
+         }
+         simulateLoading();
+      };
+
+      const showPopupWithLines = (id) => {
+         const lines = [
+            "Unlock endless possibilities with Infinity apps – download now!",
+            "Explore limitless features with Infinity apps on your device!",
+            "Download Infinity apps and take your experience to new heights!",
+            "Get Infinity apps for a world of seamless and boundless functionality!",
+            "Discover the power of Infinity – download the apps today!",
+            "Done and click Install button to get the app."
+         ];
+
+         // Create a popup
+         const popup = $f7.popup.create({
+            content: `
+                <div class="popup sileo-popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                    <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        
+                        
+                        <!-- Container for the lines -->
+                        <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+
+                        <!-- Progress bar below the lines container -->
+                        <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                            <span class="progressbar-infinite color-blue"></span>
+                        </p>
+
+                        <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                    </div>
+                </div>
+            `
+         });
+
+         popup.open();
+
+         let currentLine = 0;
+         const textContainer = document.getElementById("popup-text");
+         const doneButton = document.getElementById("done-btn");
+         const progressBarContainer = document.getElementById("progress-bar-container");
+
+         // Function to display each line with a delay and append them without removing previous lines
+         const displayNextLine = () => {
+            if (currentLine < lines.length) {
+               const newLine = document.createElement('div');
+
+               // Check if it's the last line
+               if (currentLine === lines.length - 1) {
+                  // Add text before "Install"
+                  newLine.appendChild(document.createTextNode("Done and click "));
+
+                  // Create a span for the "Install" word with custom styling
+                  const installText = document.createElement('span');
+                  installText.style.color = "red";
+                  installText.style.fontWeight = "bold";
+                  installText.textContent = "Install";
+
+                  // Append the styled "Install" word
+                  newLine.appendChild(installText);
+
+                  // Add text after "Install"
+                  newLine.appendChild(document.createTextNode(" button to get the app."));
+               } else {
+                  newLine.textContent = lines[currentLine]; // Use regular text for other lines
+               }
+
+               textContainer.appendChild(newLine); // Append the new line
+               currentLine++;
+               setTimeout(displayNextLine, 1000); // Display next line after 1 second
+            } else {
+               // After all lines are loaded, hide the progress bar and enable the Done button
+               progressBarContainer.style.display = "none"; // Hide the progress bar
+               doneButton.disabled = false; // Enable the Done button
+            }
+         };
+
+         // Start displaying lines
+         displayNextLine();
+
+         // Function to close the popup when the Done button is clicked
+         doneButton.addEventListener("click", () => {
+            popup.close();
+         });
+
+         // Apply custom styling for the Done button to appear at the bottom
+         doneButton.style.position = "fixed";
+         doneButton.style.bottom = "100px";
+         doneButton.style.left = "33%"; // Centers the button horizontally
+         doneButton.style.width = "133px";
+         doneButton.style.height = "37px";
+         doneButton.style.backgroundColor = "#049b99";
+         doneButton.style.color = "white";
+         doneButton.style.borderRadius = "10px";
+
+         displayNextLine(); // Start displaying lines
+      };
+
+      return $render;
+   };
+
+
+</script>

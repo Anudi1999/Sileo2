@@ -1,0 +1,602 @@
+<template>
+   <div class="page">
+      <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+       color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+         <div class="row"
+            style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+            <div class="col-33">
+               <a href="#" class="link back button button-raised icon-only"
+                  style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                  <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                  <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+               </a>
+            </div>
+            <div class="col-33">
+               <p
+                  style="position: absolute;right: 41%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                  Flemino
+               </p>
+            </div>
+            <div class="col-33">
+
+            </div>
+         </div>
+         <div class="item-media"><img src="img/homesileo.png"
+               style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+         </div>
+      </div>
+      <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/ubuntu.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">ubuntu</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="ubuntu"
+                              @click="${() => showDeterminate('ubuntu')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="ubuntu"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/ubuntu.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-ubuntu"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/maclion.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">mac-lion</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="maclion"
+                              @click="${() => showDeterminate('maclion')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="maclion"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/mac-lion.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-maclion"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/osjs.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">os-js</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="osjs"
+                              @click="${() => showDeterminate('osjs')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="osjs"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/os-js.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-osjs"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/webfig.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">webfig</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="webfig"
+                              @click="${() => showDeterminate('webfig')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="webfig"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/webfig.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-webfig"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/macos.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">mac-os8</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="macintoshos8" @click="${() => showDeterminate('macintoshos8')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="macintoshos8"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/mac-os8.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-macintoshos8"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/macos9.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">mac-os9</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="mac-os9"
+                              @click="${() => showDeterminate('mac-os9')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="mac-os9"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/mac-os9.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-mac-os9"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/osx.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">mac-osx104</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="mac-osx104"
+                              @click="${() => showDeterminate('mac-osx104')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="mac-osx104"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/mac-osx104.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-mac-osx104"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/win95.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-95a</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-95a"
+                              @click="${() => showDeterminate('windows-95a')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-95a"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-95a.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windows-95a"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/win95.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-95c</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-95c"
+                              @click="${() => showDeterminate('windows-95c')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-95c"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-95c.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windows-95c"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/win98.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-98</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-98"
+                              @click="${() => showDeterminate('windows-98')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windows-98"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-98.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windows-98"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/win98se.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-98-se</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windows98se"
+                              @click="${() => showDeterminate('windows98se')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windows98se"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-98-se.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windows98se"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/winme.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-me</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsme"
+                              @click="${() => showDeterminate('windowsme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsme"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-me.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windowsme"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/winNt4.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-nt4</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsnt4"
+                              @click="${() => showDeterminate('windowsnt4')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsnt4"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-nt4.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windowsnt4"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/win2000.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-2000</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windows2000"
+                              @click="${() => showDeterminate('windows2000')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windows2000"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-2000.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windows2000"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/winxp.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">windows-xp</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsxp"
+                              @click="${() => showDeterminate('windowsxp')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="windowsxp"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-xp.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windowsxp"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/app/category/OS/winxpsp2.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Windows Xp Pro</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="windowsxppro" @click="${() => showDeterminate('windowsxppro')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="windowsxppro"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://iextras.org/zjailbreak/apps/secure/os/windows-xp-sp2.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-windowsxppro"></p>
+            </ul>
+         </div>
+
+
+      </div>
+   </div>
+</template>
+
+<script>
+   export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+      let determinateLoading = false;
+
+      const showDeterminate = (id) => {
+         if (determinateLoading) return;
+         determinateLoading = true;
+
+         // Get the button and progress bar elements dynamically based on the ID
+         const getButton = document.querySelector(`button[data-id="${id}"]`);
+         const installButton = getButton.nextElementSibling;
+         const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+         // Change button text to "Queue"
+         getButton.textContent = "QUEUE";
+
+         var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+         var progress = 0;
+         function simulateLoading() {
+            setTimeout(function () {
+               var progressBefore = progress;
+               progress += Math.random() * 20;
+               $f7.progressbar.set(progressBarEl, progress);
+
+               if (progressBefore < 100) {
+                  simulateLoading(); // Continue "loading"
+               } else {
+                  determinateLoading = false;
+                  $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                  // Show the popup and simulate lines loading one by one
+                  showPopupWithLines(id);
+
+                  // Toggle buttons
+                  getButton.style.display = "none";
+                  installButton.style.display = "block";
+               }
+            }, Math.random() * 200 + 200);
+         }
+         simulateLoading();
+      };
+
+      const showPopupWithLines = (id) => {
+         const lines = [
+            "Elevate your device with Flemino OS apps – download now!",
+            "Discover seamless performance with Flemino OS apps – get them today!",
+            "Experience the next level of functionality with Flemino OS apps!",
+            "Download Flemino OS apps for a smooth and efficient mobile experience!",
+            "Unlock the full potential of your device with Flemino OS apps – download now!",
+            "Done and click Install button to get the app."
+         ];
+
+         // Create a popup
+         const popup = $f7.popup.create({
+            content: `
+                <div class="popup sileo-popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                    <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        
+                        
+                        <!-- Container for the lines -->
+                        <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+
+                        <!-- Progress bar below the lines container -->
+                        <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                            <span class="progressbar-infinite color-blue"></span>
+                        </p>
+
+                        <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                    </div>
+                </div>
+            `
+         });
+
+         popup.open();
+
+         let currentLine = 0;
+         const textContainer = document.getElementById("popup-text");
+         const doneButton = document.getElementById("done-btn");
+         const progressBarContainer = document.getElementById("progress-bar-container");
+
+         // Function to display each line with a delay and append them without removing previous lines
+         const displayNextLine = () => {
+            if (currentLine < lines.length) {
+               const newLine = document.createElement('div');
+
+               // Check if it's the last line
+               if (currentLine === lines.length - 1) {
+                  // Add text before "Install"
+                  newLine.appendChild(document.createTextNode("Done and click "));
+
+                  // Create a span for the "Install" word with custom styling
+                  const installText = document.createElement('span');
+                  installText.style.color = "red";
+                  installText.style.fontWeight = "bold";
+                  installText.textContent = "Install";
+
+                  // Append the styled "Install" word
+                  newLine.appendChild(installText);
+
+                  // Add text after "Install"
+                  newLine.appendChild(document.createTextNode(" button to get the app."));
+               } else {
+                  newLine.textContent = lines[currentLine]; // Use regular text for other lines
+               }
+
+               textContainer.appendChild(newLine); // Append the new line
+               currentLine++;
+               setTimeout(displayNextLine, 1000); // Display next line after 1 second
+            } else {
+               // After all lines are loaded, hide the progress bar and enable the Done button
+               progressBarContainer.style.display = "none"; // Hide the progress bar
+               doneButton.disabled = false; // Enable the Done button
+            }
+         };
+
+         // Start displaying lines
+         displayNextLine();
+
+         // Function to close the popup when the Done button is clicked
+         doneButton.addEventListener("click", () => {
+            popup.close();
+         });
+
+         // Apply custom styling for the Done button to appear at the bottom
+         doneButton.style.position = "fixed";
+         doneButton.style.bottom = "100px";
+         doneButton.style.left = "33%"; // Centers the button horizontally
+         doneButton.style.width = "133px";
+         doneButton.style.height = "37px";
+         doneButton.style.backgroundColor = "#049b99";
+         doneButton.style.color = "white";
+         doneButton.style.borderRadius = "10px";
+
+         displayNextLine(); // Start displaying lines
+      };
+
+      return $render;
+   };
+
+
+</script>

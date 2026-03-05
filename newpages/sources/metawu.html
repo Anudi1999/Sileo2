@@ -1,0 +1,945 @@
+<template>
+   <div class="page">
+      <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+       color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+         <div class="row"
+            style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+            <div class="col-33">
+               <a href="#" class="link back button button-raised icon-only"
+                  style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                  <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                  <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+               </a>
+            </div>
+            <div class="col-33">
+               <p
+                  style="position: absolute;right: 38%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                  Metawu
+               </p>
+            </div>
+            <div class="col-33">
+
+            </div>
+         </div>
+         <div class="item-media"><img src="img/homesileo.png"
+               style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+         </div>
+      </div>
+      <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/xColorDock.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">X Color Dock</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="xcolor"
+                              @click="${() => showDeterminate('xcolor')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="xcolor"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/XColorDock.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-xcolor"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/dye.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Dye</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="dye"
+                              @click="${() => showDeterminate('dye')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="dye"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Dye.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-dye"></p>
+            </ul>
+         </div>
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/soX.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">So X</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="sox"
+                              @click="${() => showDeterminate('sox')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="sox"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/SoX.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-sox"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/superRed.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Super Red</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="superred"
+                              @click="${() => showDeterminate('superred')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="superred"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/SuperRed.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-superred"></p>
+            </ul>
+         </div>
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/blackBrilliance.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Brilliance</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="blackbrilliance"
+                              @click="${() => showDeterminate('blackbrilliance')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="blackbrilliance"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/BlackBrilliance.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackbrilliance"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/wetPaint.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Wet Paint X</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="wetpaintx"
+                              @click="${() => showDeterminate('wetpaintx')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="wetpaintx"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/WetPaintX.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-wetpaintx"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/whiteWalls.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Whole White Walls 2</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="wholewhitewalls2"
+                              @click="${() => showDeterminate('wholewhitewalls2')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="wholewhitewalls2"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/WholeWhiteWalls2.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-wholewhitewalls2"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/zenX.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Zen X</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="zenx"
+                              @click="${() => showDeterminate('zenx')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="zenx"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/ZenX.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-zenx"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/magicDocks.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Magic Dock Pretty</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="magicdockpretty"
+                              @click="${() => showDeterminate('magicdockpretty')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="magicdockpretty"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/MagicDockPretty.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-magicdockpretty"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/colorfulDock.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Colorful Dock</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="colorfuldock" @click="${() => showDeterminate('colorfuldock')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="colorfuldock"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/ColorfulDock.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-colorfuldock"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/xmoniwall.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Xmoniwall</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="xmoniwall"
+                              @click="${() => showDeterminate('xmoniwall')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="xmoniwall"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Xmoniwall.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-xmoniwall"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/xdco.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">XdocCwall</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="xdoccwall"
+                              @click="${() => showDeterminate('xdoccwall')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="xdoccwall"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/XdocCwall.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-xdoccwall"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/xdbwall.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Xdbwall</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="xdbwall"
+                              @click="${() => showDeterminate('xdbwall')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="xdbwall"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Xdbwall.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-xdbwall"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/motion.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Harder</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="harder"
+                              @click="${() => showDeterminate('harder')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="harder"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Harder.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-harder"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/smoothy.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Smoothy</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="smoothy"
+                              @click="${() => showDeterminate('smoothy')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="smoothy"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Smoothy.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-smoothy"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/color.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Laser</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="laser"
+                              @click="${() => showDeterminate('laser')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="laser"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Laser.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-laser"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/evolve.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Power</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="power"
+                              @click="${() => showDeterminate('power')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="power"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Power.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-power"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/gradiant.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Lumina</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="lumina"
+                              @click="${() => showDeterminate('lumina')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="lumina"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Lumina.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-lumina"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/serenity.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Serenity</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="serenity"
+                              @click="${() => showDeterminate('serenity')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="serenity"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Serenity.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-serenity"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/climate.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Transparent</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="transparent"
+                              @click="${() => showDeterminate('transparent')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="transparent"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Transparent.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-transparent"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/blaster.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Ray</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="ray"
+                              @click="${() => showDeterminate('ray')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="ray"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Ray.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-ray"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/absolute.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Absolute</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="absolute"
+                              @click="${() => showDeterminate('absolute')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="absolute"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/absolute.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-absolute"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/fire.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Spring</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="spring"
+                              @click="${() => showDeterminate('spring')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="spring"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Spring.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-spring"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/funny.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Darker</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="darker"
+                              @click="${() => showDeterminate('darker')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="darker"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Darker.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-darker"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/power.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Outline</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="outline"
+                              @click="${() => showDeterminate('outline')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="outline"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Outline.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-outline"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/seasons.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Linear</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="linear"
+                              @click="${() => showDeterminate('linear')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="linear"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Linear.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-linear"></p>
+            </ul>
+         </div>
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/shelf.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Modern</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="modern"
+                              @click="${() => showDeterminate('modern')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="modern"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Modern.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-modern"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/sky.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Sky</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="sky"
+                              @click="${() => showDeterminate('sky')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="sky"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Sky.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-sky"></p>
+            </ul>
+         </div>
+
+
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Metaw/magics.png" style="border-radius: 15px;" width="40" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Magic</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="magic"
+                              @click="${() => showDeterminate('magic')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="magic"
+                              style="display: none; background-color: red !important;border: 1px solid red !important ;">
+                              <a href="http://files.iextras.org/app/secure/apps/cydia2_app/metawu_repo/Magic.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-magic"></p>
+            </ul>
+         </div>
+
+
+      </div>
+   </div>
+</template>
+
+
+<script>
+   export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+      let determinateLoading = false;
+
+      const showDeterminate = (id) => {
+         if (determinateLoading) return;
+         determinateLoading = true;
+
+         // Get the button and progress bar elements dynamically based on the ID
+         const getButton = document.querySelector(`button[data-id="${id}"]`);
+         const installButton = getButton.nextElementSibling;
+         const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+         // Change button text to "Queue"
+         getButton.textContent = "QUEUE";
+
+         var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+         var progress = 0;
+         function simulateLoading() {
+            setTimeout(function () {
+               var progressBefore = progress;
+               progress += Math.random() * 20;
+               $f7.progressbar.set(progressBarEl, progress);
+
+               if (progressBefore < 100) {
+                  simulateLoading(); // Continue "loading"
+               } else {
+                  determinateLoading = false;
+                  $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                  // Show the popup and simulate lines loading one by one
+                  showPopupWithLines(id);
+
+                  // Toggle buttons
+                  getButton.style.display = "none";
+                  installButton.style.display = "block";
+               }
+            }, Math.random() * 200 + 200);
+         }
+         simulateLoading();
+      };
+
+      const showPopupWithLines = (id) => {
+         const lines = [
+            "Unlock the power of MetaWu – download the app now!",
+            "Experience cutting-edge features with the MetaWu app – get it today!",
+            "MetaWu offers a unique experience – download and explore now!",
+            "Download MetaWu for a fresh and innovative approach to apps!",
+            "Discover the future of apps with MetaWu – download now and enjoy!",
+            "Done and click Install button to get the app."
+         ];
+
+         // Create a popup
+         const popup = $f7.popup.create({
+            content: `
+                <div class="popup sileo-popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                    <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        
+                        
+                        <!-- Container for the lines -->
+                        <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+
+                        <!-- Progress bar below the lines container -->
+                        <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                            <span class="progressbar-infinite color-blue"></span>
+                        </p>
+
+                        <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                    </div>
+                </div>
+            `
+         });
+
+         popup.open();
+
+         let currentLine = 0;
+         const textContainer = document.getElementById("popup-text");
+         const doneButton = document.getElementById("done-btn");
+         const progressBarContainer = document.getElementById("progress-bar-container");
+
+         // Function to display each line with a delay and append them without removing previous lines
+         const displayNextLine = () => {
+            if (currentLine < lines.length) {
+               const newLine = document.createElement('div');
+
+               // Check if it's the last line
+               if (currentLine === lines.length - 1) {
+                  // Add text before "Install"
+                  newLine.appendChild(document.createTextNode("Done and click "));
+
+                  // Create a span for the "Install" word with custom styling
+                  const installText = document.createElement('span');
+                  installText.style.color = "red";
+                  installText.style.fontWeight = "bold";
+                  installText.textContent = "Install";
+
+                  // Append the styled "Install" word
+                  newLine.appendChild(installText);
+
+                  // Add text after "Install"
+                  newLine.appendChild(document.createTextNode(" button to get the app."));
+               } else {
+                  newLine.textContent = lines[currentLine]; // Use regular text for other lines
+               }
+
+               textContainer.appendChild(newLine); // Append the new line
+               currentLine++;
+               setTimeout(displayNextLine, 1000); // Display next line after 1 second
+            } else {
+               // After all lines are loaded, hide the progress bar and enable the Done button
+               progressBarContainer.style.display = "none"; // Hide the progress bar
+               doneButton.disabled = false; // Enable the Done button
+            }
+         };
+
+         // Start displaying lines
+         displayNextLine();
+
+         // Function to close the popup when the Done button is clicked
+         doneButton.addEventListener("click", () => {
+            popup.close();
+         });
+
+         // Apply custom styling for the Done button to appear at the bottom
+         doneButton.style.position = "fixed";
+         doneButton.style.bottom = "100px";
+         doneButton.style.left = "33%"; // Centers the button horizontally
+         doneButton.style.width = "133px";
+         doneButton.style.height = "37px";
+         doneButton.style.backgroundColor = "#049b99";
+         doneButton.style.color = "white";
+         doneButton.style.borderRadius = "10px";
+
+         displayNextLine(); // Start displaying lines
+      };
+
+      return $render;
+   };
+
+
+</script>

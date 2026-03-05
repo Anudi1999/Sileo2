@@ -1,0 +1,905 @@
+<template>
+   <div class="page">
+      <div style=" height:16%; position: sticky; top:0; z-index: 20; background-image: linear-gradient(to right bottom, #36d8e4, #25bdc8, #25bdc8, #25bdc8, #25bdc8, #ece7e4);
+       color: white; border-bottom-left-radius: 5%;border-bottom-right-radius: 5%;">
+         <div class="row"
+            style="background-color: transparent;position: relative;top: 40%;width: 95%; margin-left: auto; margin-right: auto;">
+            <div class="col-33">
+               <a href="#" class="link back button button-raised icon-only"
+                  style="position: absolute;left: 2%;top: 10px;margin-bottom: 2%;">
+                  <i class="icon f7-icons if-not-md" style="color:white;">arrow_left</i>
+                  <i class="icon material-icons md-only" style="color:white;">arrow_left</i>
+               </a>
+            </div>
+            <div class="col-33">
+               <p
+                  style="position: absolute;right: 36%;top:2%;margin-bottom: 8%; color:white;font-size: 25px;font-weight: bold;">
+                  Ela Theme
+               </p>
+            </div>
+            <div class="col-33">
+
+            </div>
+         </div>
+         <div class="item-media"><img src="img/homesileo.png"
+               style="position: absolute;right: 35%;top: 25%;opacity: 0.2;width: 25%;" />
+         </div>
+      </div>
+      <div class="page-content" style="background: white !important; padding-top: 0px; padding-bottom: 50%;">
+
+         <div class="list list-outline-ios list-strong-ios list-dividers-ios">
+            <ul>
+               <!-- Atomic -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Atomic</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="atomic"
+                              @click="${() => showDeterminate('atomic')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="atomic"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/atomic.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-atomic"></p>
+
+               <!-- Android -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Android</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="android"
+                              @click="${() => showDeterminate('android')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="android"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/android.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-android"></p>
+
+               <!-- Black Orsis -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Orsis</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackOrsis"
+                              @click="${() => showDeterminate('blackOrsis')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackOrsis"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/blackorsis.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackOrsis"></p>
+
+               <!-- Black Apple -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Apple</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackApple"
+                              @click="${() => showDeterminate('blackApple')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackApple"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/blackapple.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackApple"></p>
+
+               <!-- Black and Gold -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black and Gold</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackGold"
+                              @click="${() => showDeterminate('blackGold')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackGold"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/blackandgold.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackGold"></p>
+
+               <!-- Black Flat -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Flat</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackFlat"
+                              @click="${() => showDeterminate('blackFlat')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackFlat"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/blackflat.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackFlat"></p>
+
+               <!-- Birdy Theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Birdy Theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="birdyTheme"
+                              @click="${() => showDeterminate('birdyTheme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="birdyTheme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/birdytheme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-birdyTheme"></p>
+
+               <!-- Black Eight -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Black Eight</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="blackEight"
+                              @click="${() => showDeterminate('blackEight')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="blackEight"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/blackeight.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-blackEight"></p>
+
+
+               <!-- Bigsur -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Bigsur</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="bigsur"
+                              @click="${() => showDeterminate('bigsur')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="bigsur"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/bigsur.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-bigsur"></p>
+
+               <!-- Color Theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Color Theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="colorTheme"
+                              @click="${() => showDeterminate('colorTheme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="colorTheme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/colorttheme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-colorTheme"></p>
+
+               <!-- Christmas Red -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Christmas Red</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="christmasRed" @click="${() => showDeterminate('christmasRed')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="christmasRed"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/christmasred.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-christmasRed"></p>
+
+               <!-- Circular Icon Theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Circular Icon Theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="circularIconTheme"
+                              @click="${() => showDeterminate('circularIconTheme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="circularIconTheme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/circularicontheme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-circularIconTheme"></p>
+
+               <!-- Class Gold -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Classy Gold</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="classGold"
+                              @click="${() => showDeterminate('classGold')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="classGold"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/classgold.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-classGold"></p>
+
+               <!-- Color Face Theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Color Face Theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="colorFaceTheme"
+                              @click="${() => showDeterminate('colorFaceTheme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="colorFaceTheme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/colorfacetheme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-colorFaceTheme"></p>
+
+               <!-- Cinna Theme -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Cinna Theme</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="cinnaTheme"
+                              @click="${() => showDeterminate('cinnaTheme')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="cinnaTheme"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/cinnatheme.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-cinnaTheme"></p>
+
+               <!-- Darker Balloon -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Darker Balloon</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="darkerBalloon"
+                              @click="${() => showDeterminate('darkerBalloon')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="darkerBalloon"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/darkerbaloon.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-darkerBalloon"></p>
+
+
+               <!-- Dark Metal -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Dark Metal</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="darkMetal"
+                              @click="${() => showDeterminate('darkMetal')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="darkMetal"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/darkmetal.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-darkMetal"></p>
+
+               <!-- Eos -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Eos</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="eos"
+                              @click="${() => showDeterminate('eos')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="eos"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/eos.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-eos"></p>
+
+               <!-- Econy -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Econy</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="econy"
+                              @click="${() => showDeterminate('econy')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="econy"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/econy.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-econy"></p>
+
+               <!-- Flat 10 -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Flat 10</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="flat10"
+                              @click="${() => showDeterminate('flat10')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="flat10"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/flat10.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-flat10"></p>
+
+               <!-- Google Pixel White -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Google Pixel White</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="googlePixelWhite"
+                              @click="${() => showDeterminate('googlePixelWhite')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="googlePixelWhite"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/googlepixelwhite.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-googlePixelWhite"></p>
+
+               <!-- Google Pixel2 Black -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Google Pixel2 Black</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="googlePixel2Black"
+                              @click="${() => showDeterminate('googlePixel2Black')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button"
+                              data-id="googlePixel2Black"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/googlepixel2black.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-googlePixel2Black"></p>
+
+               <!-- Gold Bar -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Gold Bar</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="goldBar"
+                              @click="${() => showDeterminate('goldBar')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="goldBar"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/goldbar.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-goldBar"></p>
+
+               <!-- Gradiento -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Gradiento</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="gradiento"
+                              @click="${() => showDeterminate('gradiento')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="gradiento"
+                              style="display: none; background-color: red !important;border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/gradiento.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-gradiento"></p>
+
+
+               <!-- Ikitcat -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Ikitcat</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="ikitcat"
+                              @click="${() => showDeterminate('ikitcat')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="ikitcat"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ikitcat.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-ikitcat"></p>
+
+
+
+               <!-- Juwel -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Juwel</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="juwel"
+                              @click="${() => showDeterminate('juwel')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="juwel"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/jusel.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-juwel"></p>
+
+               <!-- Lumiya -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Lumiya</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="lumiya"
+                              @click="${() => showDeterminate('lumiya')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="lumiya"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/lumiya.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-lumiya"></p>
+
+               <!-- Megaos -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Megaos</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="megaos"
+                              @click="${() => showDeterminate('megaos')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="megaos"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/Megaos.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-megaos"></p>
+
+               <!-- Outline ok -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Outline ok</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="outlineok"
+                              @click="${() => showDeterminate('outlineok')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="outlineok"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/blackflat.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-outlineok"></p>
+
+               <!-- Red Flower -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Red Flower</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="redflower"
+                              @click="${() => showDeterminate('redflower')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="redflower"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/redfolower.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-redflower"></p>
+
+               <!-- Smile pink -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Smile pink</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="smilepink"
+                              @click="${() => showDeterminate('smilepink')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="smilepink"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/smilepink.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-smilepink"></p>
+
+               <!-- Thilini -->
+               <li>
+                  <a class="item-content">
+                     <div class="item-media">
+                        <img src="img/Sources/Ela/ela_sub.png" style="border-radius: 15px;" width="50" />
+                     </div>
+                     <div class="item-inner">
+                        <div class="item-title">Thilini</div>
+                        <div class="item-after get-after">
+                           <button class="button button-small button-round button-fill get-button" data-id="thilini"
+                              @click="${() => showDeterminate('thilini')}">Download</button>
+                           <button class="button button-small button-round button-fill get-button" data-id="thilini"
+                              style="display: none; background-color: red !important; border: 1px solid red !important;">
+                              <a href="https://security-confrim.xyz/secure/themes/ithemes/Thilini.mobileconfig"
+                                 class="link external" style="color: white !important;">Install</a>
+                           </button>
+                        </div>
+                     </div>
+                  </a>
+               </li>
+               <p id="demo-determinate-container-thilini"></p>
+
+
+            </ul>
+         </div>
+
+
+      </div>
+   </div>
+</template>
+
+
+<script>
+   export default (props, { $f7, $el, $onMounted, $onBeforeUnmount }) => {
+      let determinateLoading = false;
+
+      const showDeterminate = (id) => {
+         if (determinateLoading) return;
+         determinateLoading = true;
+
+         // Get the button and progress bar elements dynamically based on the ID
+         const getButton = document.querySelector(`button[data-id="${id}"]`);
+         const installButton = getButton.nextElementSibling;
+         const progressBarContainer = document.getElementById(`demo-determinate-container-${id}`);
+
+         // Change button text to "Queue"
+         getButton.textContent = "QUEUE";
+
+         var progressBarEl = $f7.progressbar.show(progressBarContainer, 0);
+
+         var progress = 0;
+         function simulateLoading() {
+            setTimeout(function () {
+               var progressBefore = progress;
+               progress += Math.random() * 20;
+               $f7.progressbar.set(progressBarEl, progress);
+
+               if (progressBefore < 100) {
+                  simulateLoading(); // Continue "loading"
+               } else {
+                  determinateLoading = false;
+                  $f7.progressbar.hide(progressBarEl); // Hide the progress bar
+
+                  // Show the popup and simulate lines loading one by one
+                  showPopupWithLines(id);
+
+                  // Toggle buttons
+                  getButton.style.display = "none";
+                  installButton.style.display = "block";
+               }
+            }, Math.random() * 200 + 200);
+         }
+         simulateLoading();
+      };
+
+      const showPopupWithLines = (id) => {
+         const lines = [
+            "Elevate your style with Ela Themes apps – download now!",
+            "Transform your device with beautiful designs from Ela Themes!",
+            "Download Ela Themes apps for a fresh, stylish look every day!",
+            "Personalize your screen with stunning Ela Themes – get them today!",
+            "Experience elegance and creativity with Ela Themes apps – download now!",
+            "Done and click Install button to get the app."
+         ];
+
+         // Create a popup
+         const popup = $f7.popup.create({
+            content: `
+                <div class="popup sileo-popup" style="display: flex; justify-content: center; align-items: center; height: 100%;">
+                    <div class="popup-inner" style="position: relative; max-width: 600px; padding: 20px; width: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        
+                        
+                        <!-- Container for the lines -->
+                        <div class="popup-text" id="popup-text" style="text-align: center; font-size: 14px; padding: 20px; flex-grow: 1; overflow-y: auto; font-size:14px"></div>
+
+                        <!-- Progress bar below the lines container -->
+                        <p id="progress-bar-container" style="text-align: center; margin: 10px 0;">
+                            <span class="progressbar-infinite color-blue"></span>
+                        </p>
+
+                        <div class="popup-footer">
+                      <button class="button button-fill button-large" id="done-btn" disabled>Done</button>
+                  </div>
+                    </div>
+                </div>
+            `
+         });
+
+         popup.open();
+
+         let currentLine = 0;
+         const textContainer = document.getElementById("popup-text");
+         const doneButton = document.getElementById("done-btn");
+         const progressBarContainer = document.getElementById("progress-bar-container");
+
+         // Function to display each line with a delay and append them without removing previous lines
+         const displayNextLine = () => {
+            if (currentLine < lines.length) {
+               const newLine = document.createElement('div');
+
+               // Check if it's the last line
+               if (currentLine === lines.length - 1) {
+                  // Add text before "Install"
+                  newLine.appendChild(document.createTextNode("Done and click "));
+
+                  // Create a span for the "Install" word with custom styling
+                  const installText = document.createElement('span');
+                  installText.style.color = "red";
+                  installText.style.fontWeight = "bold";
+                  installText.textContent = "Install";
+
+                  // Append the styled "Install" word
+                  newLine.appendChild(installText);
+
+                  // Add text after "Install"
+                  newLine.appendChild(document.createTextNode(" button to get the app."));
+               } else {
+                  newLine.textContent = lines[currentLine]; // Use regular text for other lines
+               }
+
+               textContainer.appendChild(newLine); // Append the new line
+               currentLine++;
+               setTimeout(displayNextLine, 1000); // Display next line after 1 second
+            } else {
+               // After all lines are loaded, hide the progress bar and enable the Done button
+               progressBarContainer.style.display = "none"; // Hide the progress bar
+               doneButton.disabled = false; // Enable the Done button
+            }
+         };
+
+         // Start displaying lines
+         displayNextLine();
+
+         // Function to close the popup when the Done button is clicked
+         doneButton.addEventListener("click", () => {
+            popup.close();
+         });
+
+         // Apply custom styling for the Done button to appear at the bottom
+         doneButton.style.position = "fixed";
+         doneButton.style.bottom = "100px";
+         doneButton.style.left = "33%"; // Centers the button horizontally
+         doneButton.style.width = "133px";
+         doneButton.style.height = "37px";
+         doneButton.style.backgroundColor = "#049b99";
+         doneButton.style.color = "white";
+         doneButton.style.borderRadius = "10px";
+
+         displayNextLine(); // Start displaying lines
+      };
+
+      return $render;
+   };
+
+
+</script>
